@@ -15,3 +15,6 @@
   # Vite 8 wants ^20.19 || >=22.12. Pin it so a Netlify image bump cannot
   # change the build under us.
   NODE_VERSION = "20"
+  # Public routing settings, independent of any local environment file.
+  VITE_API_URL = "https://propertyloopbackend-production.up.railway.app/api"
+  VITE_AUTH_URL = "/api"

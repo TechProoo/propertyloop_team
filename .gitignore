@@ -24,6 +24,5 @@ dist-ssr
 *.sw?
 
 # Local API config
-.env
-.env.local
-.env.*.local
+.env*
+!.env.example
